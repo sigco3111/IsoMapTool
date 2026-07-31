@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "IsoMapTool", "IsoMapTool.vcproj", "{200D0713-C225-4B01-8B59-83A2978EEA56}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{200D0713-C225-4B01-8B59-83A2978EEA56}.Debug.ActiveCfg = Debug|Win32
+		{200D0713-C225-4B01-8B59-83A2978EEA56}.Debug.Build.0 = Debug|Win32
+		{200D0713-C225-4B01-8B59-83A2978EEA56}.Release.ActiveCfg = Release|Win32
+		{200D0713-C225-4B01-8B59-83A2978EEA56}.Release.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

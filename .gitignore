@@ -1,0 +1,71 @@
+# ============================================
+# IsoMapTool — .gitignore
+# 2003년 VC++ 6.0 / VS2003 MFC 프로젝트용
+# ============================================
+
+# ── macOS / OS 메타데이터 ──
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Visual C++ 6.0 빌드 산출물 ──
+*.opt
+*.ncb
+*.plg
+*.clw
+*.aps
+*.positions
+*.suo
+*.sbr
+*.bsc
+*.obj
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.tlb
+*.hpj
+*.tmp
+
+# ── Visual C++ 6.0 / VS2003 공통 ──
+*.user
+*.userosscache
+*.sln.docstates
+*.vcproj.*.user
+
+# ── Debug / Release 폴더 산출물 ──
+# (전체 보존 결정 시 주석 처리. 단, *.exe/obj/pdb는 제외 권장)
+# Debug/
+# Release/
+*.exe
+*.dll
+*.lib
+
+# ── 빌드 로그 ──
+*.log
+*.htm
+BuildLog.htm
+
+# ── 에디터 / IDE ──
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── 사용자 캐시 / 임시 ──
+*.cache
+*.bak
+*.orig
+*.rej
+
+# ── 단계별 백업 ZIP (2026 공개 시 제외, README 히스토리 표에만 보존) ──
+BackUp/*.zip
